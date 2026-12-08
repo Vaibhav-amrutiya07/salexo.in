@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Salexo—CRM | Best CRM toll to manage Sales,leads and lead followups.</title>
+  <!-- Bootstrap 5 + icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- AOS 2.3.1 -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- GSAP + ScrollTrigger (ultra‑smooth advanced animations) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- THREE.js (cinematic 3D background) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="style-1.css">
+
+</head>
+
+<body>
+  <!-- 3D CANVAS BACKGROUND (cinematic particle field) -->
+  <canvas id="three-canvas"></canvas>
+
+  <!-- Navbar (ultra glass) -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-semibold d-flex align-items-center gap-2" href="#">
+        <div class="logo-desi">
+          <img src="images/logo (1).png" alt="Salexo" height="44" class="logo-img">
+        </div>
+        <span class="visually-hidden">Salexo</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how">How it works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mobile">Mobile App</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3 my-2 my-lg-0">
+            <a class="btn btn-sm btn-primary" href="login.html">Login</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero (cinematic) -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1200" data-aos-easing="ease-out-cubic">
+          <h1 class="display-4 fw-bold mb-3" style="font-size: 3.5rem; line-height: 1.1;">
+            Turn Conversations into <span class="text-info"
+              style="background: linear-gradient(145deg, #a0d0ff, #5AA3C6); -webkit-background-clip:text; background-clip:text; color:transparent !important;">Conversions</span>.
+          </h1>
+          <p class="lead mb-4" style="color: rgba(255,255,255,0.8); font-size: 1.35rem;">
+            Salexo helps you capture every lead, automate follow-ups, and close more deals — all from one powerful,
+            easy-to-use platform.
+          </p>
+          <div class="d-flex gap-3">
+            <button class="btn btn-primary btn-lg px-5 py-3" data-bs-toggle="modal" data-bs-target="#demoModal"
+              style="border-radius: 50px; font-weight: 600; letter-spacing: 1px;">
+              Schedule a Demo
+            </button>
+          </div>
+          <div class="d-flex gap-4 mt-5 text-secondary small">
+            <span><i class="bi bi-check2-circle" style="color: #5aa3c6;"></i> No credit card</span>
+            <span><i class="bi bi-check2-circle" style="color: #5aa3c6;"></i> 24×7 support</span>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300" data-aos-duration="1200">
+          <div class="glass p-3">
+            <img src="images/salexo-CRM.png" class="w-100 rounded" alt="Salexo Dashboard preview"
+              style="border-radius: 20px !important;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About (preserved content, but supercharged with AOS) -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000">
+          <h2 class="fw-bold mb-4" style="font-size: 2.8rem;">Meet Salexo — your pipeline, unified.</h2>
+          <p class="text-secondary" style="font-size: 1.2rem;">
+            Spreadsheets, sticky notes, and siloed tools slow teams down. Salexo centralizes lead capture, follow-ups,
+            quotes, and analytics — so your sales motion is organized, automated, and measurable.
+          </p>
+          <ul class="list-unstyled mt-4">
+            <li class="mb-3 fs-5"><i class="bi bi-check2-circle text-info me-3"></i> Capture leads from web & mobile
+            </li>
+            <li class="mb-3 fs-5"><i class="bi bi-check2-circle text-info me-3"></i> Automate reminders & tasks</li>
+            <li class="mb-3 fs-5"><i class="bi bi-check2-circle text-info me-3"></i> Generate quotations & track deals
+            </li>
+            <li class="mb-3 fs-5"><i class="bi bi-check2-circle text-info me-3"></i> Real-time dashboards & reports</li>
+          </ul>
+          <a href="#features" class="btn btn-outline-light btn-lg mt-3 px-5"
+            style="border-radius: 40px; border-width: 2px;">Explore Features</a>
+        </div>
+        <div class="col-lg-6">
+          <div class="row g-4">
+            <div class="col-6" data-aos="flip-up" data-aos-delay="100">
+              <div class="feature-card p-4 h-100">
+                <div class="pill mb-3 p-3"><i class="bi bi-journal-plus fs-4"></i></div>
+                <h5 class="fw-bold">Lead Entry</h5>
+                <p class="text-secondary small mb-0">Add leads in seconds with required fields and smart defaults.</p>
+              </div>
+            </div>
+            <div class="col-6" data-aos="flip-up" data-aos-delay="200">
+              <div class="feature-card p-4 h-100">
+                <div class="pill mb-3 p-3"><i class="bi bi-bell fs-4"></i></div>
+                <h5 class="fw-bold">Follow-Ups</h5>
+                <p class="text-secondary small mb-0">Auto-schedule reminders so nothing slips through.</p>
+              </div>
+            </div>
+            <div class="col-6" data-aos="flip-up" data-aos-delay="300">
+              <div class="feature-card p-4 h-100">
+                <div class="pill mb-3 p-3"><i class="bi bi-receipt fs-4"></i></div>
+                <h5 class="fw-bold">Quotations</h5>
+                <p class="text-secondary small mb-0">Create, send, and track quotes with status updates.</p>
+              </div>
+            </div>
+            <div class="col-6" data-aos="flip-up" data-aos-delay="400">
+              <div class="feature-card p-4 h-100">
+                <div class="pill mb-3 p-3"><i class="bi bi-graph-up fs-4"></i></div>
+                <h5 class="fw-bold">Insights</h5>
+                <p class="text-secondary small mb-0">See conversions, ROI, and team performance at a glance.</p>
+              </div>
+            </div>
+          </div>
+          <p class="text-secondary small mt-4 ms-1">Android app available — manage on the go.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof / CTA -->
+  <section class="section pt-0">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6" data-aos="zoom-in-right" data-aos-duration="1100">
+          <img src="images/bar-chart.png" alt="Salexo CRM Visual" class="w-100 rounded shadow"
+            style="border-radius: 30px !important; border: 2px solid rgba(90,163,198,0.3);">
+        </div>
+        <div class="col-lg-6" data-aos="zoom-in-left" data-aos-delay="200">
+          <div class="cta-band p-5 h-100 d-flex flex-column justify-content-center"
+            style="background: rgba(20,40,60,0.7); backdrop-filter: blur(16px); border-radius: 40px; border: 1px solid rgba(90,163,198,0.4);">
+            <h3 class="fw-bold mb-3 display-6">Ready to organize, automate, and grow?</h3>
+            <p class="mb-4 fs-5">Track, follow-up, and convert prospects into loyal clients — effortlessly.</p>
+            <ul class="text-secondary mt-3">
+              <li class="mb-3 fs-5"><i class="bi bi-check2-circle text-info me-2"></i> Built for speed and simplicity
+              </li>
+              <li class="mb-3 fs-5"><i class="bi bi-check2-circle text-info me-2"></i> Actionable analytics — no data
+                jungle</li>
+              <li class="mb-3 fs-5"><i class="bi bi-check2-circle text-info me-2"></i> World-class support when you need
+                it</li>
+            </ul>
+            <div class="d-flex gap-3 mt-2">
+              <button class="btn btn-primary btn-lg px-5 py-3" data-bs-toggle="modal" data-bs-target="#demoModal"
+                style="border-radius: 50px;">Book a Demo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features (3D flip cards) -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-down">
+        <h2 class="fw-bold">Everything you need to scale sales</h2>
+        <p class="text-secondary text-center fs-4">Simple to start. Powerful as you grow.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="50">
+          <div class="feature-card p-4">
+            <div class="pill mb-3 p-3"><i class="bi bi-ui-checks fs-4"></i></div>
+            <h5 class="fw-bold">Lead Entry, Simplified</h5>
+            <p class="text-secondary">Add leads via web/mobile with mandatory fields, notes, and auto-reminders that
+              reduce manual work.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="100">
+          <div class="feature-card p-4">
+            <div class="pill mb-3 p-3"><i class="bi bi-calendar-check fs-4"></i></div>
+            <h5 class="fw-bold">Automated Follow-Ups</h5>
+            <p class="text-secondary">Schedule, track, and mark follow-ups as pending or done — keep your team on the
+              same page.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="150">
+          <div class="feature-card p-4">
+            <div class="pill mb-3 p-3"><i class="bi bi-file-earmark-text fs-4"></i></div>
+            <h5 class="fw-bold">Quotations & Deals</h5>
+            <p class="text-secondary">Generate professional quotes, send instantly, and track deal status through every
+              stage.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="200">
+          <div class="feature-card p-4">
+            <div class="pill mb-3 p-3"><i class="bi bi-speedometer2 fs-4"></i></div>
+            <h5 class="fw-bold">Analytics & Reports</h5>
+            <p class="text-secondary">Visual dashboards show leads generated vs. converted, ROI, and performance trends.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="250">
+          <div class="feature-card p-4">
+            <div class="pill mb-3 p-3"><i class="bi bi-phone fs-4"></i></div>
+            <h5 class="fw-bold">Mobile App</h5>
+            <p class="text-secondary">Instant notifications, one-tap updates, and on-the-go analytics for field teams.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="300">
+          <div class="feature-card p-4">
+            <div class="pill mb-3 p-3"><i class="bi bi-cloud-arrow-down fs-4"></i></div>
+            <h5 class="fw-bold">Cloud-Based & Secure</h5>
+            <p class="text-secondary">Fast setup, no servers to manage, and secure infrastructure out of the box.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CTA SECTION - 7 DAYS DEMO (Premium Highlight) -->
+  <section id="demo-cta" class="section" style="padding: 80px 0 60px !important;">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <!-- Main CTA Card with Cinematic Glass Effect -->
+          <div data-aos="zoom-in" data-aos-duration="1400" data-aos-easing="ease-out-cubic">
+            <div class="demo-cta-card position-relative overflow-hidden">
+
+              <!-- Animated Background Orbs -->
+              <div class="cta-orb orb-1"></div>
+              <div class="cta-orb orb-2"></div>
+
+              <!-- Glowing Border Animation -->
+              <div class="cta-gradient-border"></div>
+
+              <!-- Content with 3D Tilt Effect -->
+              <div class="row align-items-center g-5 position-relative cta-content">
+                <div class="col-lg-8">
+                  <!-- Floating Badge -->
+                  <span class="cta-badge">
+                    ⚡ LIMITED OFFER ⚡
+                  </span>
+
+                  <!-- Main Headline with Split Animation -->
+                  <h2 class="cta-headline">
+                    Get a demo for <br>
+                    <span class="cta-highlight">
+                      7 Days FREE
+                    </span>
+                  </h2>
+
+                  <!-- Value Proposition -->
+                  <p class="cta-lead">
+                    Experience the full power of Salexo — <span class="cta-underline">no credit card required</span>
+                  </p>
+                </div>
+
+                <div class="col-lg-4 text-lg-end">
+                  <!-- Epic Button with 3D Hover -->
+                  <button class="btn cta-button" data-bs-toggle="modal" data-bs-target="#demoModal">
+                    <span class="cta-button-text">Get Demo</span>
+                    <div class="cta-button-shine"></div>
+                    <div class="cta-button-glow"></div>
+                  </button>
+
+                  <!-- Micro Text -->
+                  <p class="cta-micro-text">
+                    ✦ 7 days full access ✦ Cancel anytime ✦
+                  </p>
+                </div>
+              </div>
+
+              <!-- Decorative Elements -->
+              <div class="cta-decorative-number">7</div>
+              <div class="cta-decorative-corner"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing / CTA -->
+  <section id="cta" class="section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-down">
+        <h2 class="fw-bold">Plans</h2>
+        <p class="text-secondary text-center fs-4">Transparent pricing that scales with your team.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="100">
+          <div class="feature-card p-4 h-100">
+            <h5 class="mb-1 fs-3 fw-bold !order-1">Monthly</h5>
+            <p class="text-secondary small mb-3 !order-2">For individuals and Exhibitor</p>
+            <h3 class="mb-3 display-5 fw-bold">₹999<span class="fs-6 text-secondary"> / mo</span></h3>
+            <ul class="text-secondary list-unstyled mb-3">
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> 3 user</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> 1 Admin</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> Lead capture & follow-ups</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> Basic reports</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> Sales Pipeline</li>
+            </ul>
+            <a href="registration.html" class="btn btn-primary w-100 py-3">Buy Now</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="200">
+          <div class="feature-card p-4 h-100 border-2" style="border-color: #5AA3C6 !important;">
+            <h5 class="mb-1 fs-3 fw-bold">6 Months</h5>
+            <p class="text-secondary small mb-3">For growing sales teams</p>
+            <h3 class="mb-3 display-5 fw-bold">₹4499<span class="fs-6 text-secondary"> / 6 mo</span></h3>
+            <ul class="text-secondary list-unstyled mb-3">
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> 3 user</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> 1 Admin</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> Lead capture & follow-ups</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> Basic reports</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> Sales Pipeline</li>
+            </ul>
+            <a href="registration.html" class="btn btn-primary w-100 py-3">Buy Now</a>
+          </div>
+        </div>
+        <div class="col-md-12 col-lg-4" data-aos="zoom-in-up" data-aos-delay="300">
+          <div class="feature-card p-4 h-100">
+            <h5 class="mb-1 fs-3 fw-bold">Yearly</h5>
+            <p class="text-secondary small mb-3">For advanced security & scale</p>
+            <h3 class="mb-3 display-5 fw-bold">₹6999<span class="fs-6 text-secondary"> / yr</span></h3>
+            <ul class="text-secondary list-unstyled mb-3">
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> 3 user</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> 1 Admin</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> Lead capture & follow-ups</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> Basic reports</li>
+              <li class="mb-2"><i class="bi bi-check2-circle text-info me-2"></i> Sales Pipeline</li>
+            </ul>
+            <a href="registration.html" class="btn btn-primary w-100 py-3">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works (3D steps) -->
+  <section id="how" class="section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-down">
+        <h2 class="fw-bold">How it works</h2>
+        <p class="text-secondary text-center fs-4">A streamlined workflow from lead to loyal customer.</p>
+      </div>
+      <div class="row g-4 how-rail">
+        <div class="col-lg-4" data-aos="fade-right" data-aos-delay="100">
+          <div class="step step-card p-4">
+            <div class="num mb-3 mx-auto" style="width: 80px; height: 80px; font-size: 2.2rem;">1</div>
+            <div class="text-center">
+              <div class="step-kicker text-uppercase fw-semibold text-info">Capture</div>
+              <h4 class="mb-2 fw-bold">Add Leads</h4>
+              <p class="text-secondary">Capture new prospects via web forms or the mobile app. Log notes, tags, and
+                source in one place.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="step step-card p-4">
+            <div class="num mb-3 mx-auto" style="width: 80px; height: 80px; font-size: 2.2rem;">2</div>
+            <div class="text-center">
+              <div class="step-kicker text-uppercase fw-semibold text-info">Automate</div>
+              <h4 class="mb-2 fw-bold">Schedule Follow-Ups</h4>
+              <p class="text-secondary">Automate reminders, assign owners, and track status so you never miss the
+                moment.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4" data-aos="fade-left" data-aos-delay="300">
+          <div class="step step-card p-4">
+            <div class="num mb-3 mx-auto" style="width: 80px; height: 80px; font-size: 2.2rem;">3</div>
+            <div class="text-center">
+              <div class="step-kicker text-uppercase fw-semibold text-info">Convert</div>
+              <h4 class="mb-2 fw-bold">Analyze & Convert</h4>
+              <p class="text-secondary">Use real-time analytics to focus on high-intent leads and close with confidence.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile App -->
+  <section id="mobile" class="section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-down">
+        <h2 class="fw-bold">Salexo for Android</h2>
+        <p class="text-secondary text-center fs-4">Work anywhere with instant notifications, quick lead entry, and
+          pocket-sized analytics.</p>
+      </div>
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="flip-right" data-aos-delay="100">
+          <img src="images/app.jpg" class="w-100 rounded glass" alt="Salexo Mobile App"
+            style="height: 450px; object-fit: cover; border-radius: 40px !important;">
+        </div>
+        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+          <ul class="list-unstyled fs-4">
+            <li class="mb-4"><i class="bi bi-bell-fill me-3 text-info"></i><strong>Instant notifications:</strong> act
+              on hot leads immediately.</li>
+            <li class="mb-4"><i class="bi bi-journal-plus me-3 text-info"></i><strong>Fast lead entry:</strong> capture
+              essentials in seconds.</li>
+            <li class="mb-4"><i class="bi bi-graph-up me-3 text-info"></i><strong>On-the-go analytics:</strong> check
+              performance anytime.</li>
+          </ul>
+          <a href="https://play.google.com/store/apps/details?id=com.apollo.salexo" target="_blank" rel="noopener">
+            <img src="images/download.png" alt="Get it on Google Play"
+              style="height:70px; width:auto; filter: drop-shadow(0 0 20px rgba(90,163,198,0.5));">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact (dark cyber panel) -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+          <div class="contact-panel-dark p-5">
+            <span class="ribbon"
+              style="background: #5AA3C6; color: black; padding: 8px 20px; border-radius: 40px; font-weight: 700;">Let’s
+              connect</span>
+            <h2 class="fw-bold mb-3 display-5 mt-4">Talk to Salexo</h2>
+            <p class="mt-2 mb-4 fs-5">Follow, call, or email — we’ll get back fast.</p>
+            <div class="social-stack mb-4">
+              <a href="https://www.instagram.com/salexo.leadcrm/" target="_blank" class="social-badge"
+                style="background: rgba(255,255,255,0.1); padding: 14px; border-radius: 20px;"><i
+                  class="bi bi-instagram fs-3"></i></a>
+              <a href="https://www.facebook.com/salexo.leadcrm" target="_blank" class="social-badge"
+                style="background: rgba(255,255,255,0.1); padding: 14px; border-radius: 20px;"><i
+                  class="bi bi-facebook fs-3"></i></a>
+            </div>
+            <div class="d-flex flex-column flex-md-row gap-3 mb-4">
+              <a href="tel:+91 63567 63136" class="contact-chip p-3">
+                <span class="chip-icon me-2"><i class="bi bi-telephone fs-3"></i></span>
+                <div class="chip-body"><span class="chip-label small">Phone</span><span class="chip-value fs-5">+91
+                    63567 63136</span></div>
+              </a>
+              <a href="mailto:info@salexo.in" class="contact-chip p-3">
+                <span class="chip-icon me-2"><i class="bi bi-envelope fs-3"></i></span>
+                <div class="chip-body"><span class="chip-label small">Email</span><span
+                    class="chip-value fs-5">info@salexo.in</span></div>
+              </a>
+            </div>
+            <button class="btn btn-primary btn-lg px-5 py-3 mt-2" data-bs-toggle="modal" data-bs-target="#demoModal"
+              style="border-radius: 50px;">Contact us for demo</button>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+          <div class="feature-card p-5 h-100">
+            <h4 class="fw-bold mb-4">Why teams choose Salexo</h4>
+            <ul class="text-secondary mt-3 fs-5">
+              <li class="mb-4"><i class="bi bi-check2-circle text-info me-3"></i> Built for speed and simplicity</li>
+              <li class="mb-4"><i class="bi bi-check2-circle text-info me-3"></i> Actionable analytics — no data jungle
+              </li>
+              <li class="mb-4"><i class="bi bi-check2-circle text-info me-3"></i> World-class support when you need it
+              </li>
+            </ul>
+            <hr style="border-color: rgba(90,163,198,0.3);">
+            <div class="d-flex align-items-center gap-4 mt-4">
+              <i class="bi bi-shield-lock-check fs-1 text-info"></i>
+              <div class="small text-secondary fs-6">Your data is encrypted in transit and at rest. We never sell or
+                share your data.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-5"
+    style="border-top: 1px solid rgba(90,163,198,0.2); background: rgba(6,12,20,0.8); backdrop-filter: blur(8px);">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between">
+      <div class="small text-secondary text-center">© <span id="year"></span> Salexo. All rights reserved. Design &
+        Develop by <a href="https://www.apolloinfotech.com/" target="_blank"
+          class="fw-semibold text-info link-underline">ApolloInfotech</a></div>
+      <div class="d-flex gap-4 small">
+        <a href="terms&condition.html" class="link-light text-decoration-none hover-glow">Terms & Condition</a>
+        <a href="#" class="link-light text-decoration-none hover-glow">Privacy Policy</a>
+        <a href="#" class="link-light text-decoration-none hover-glow">Refund Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp & back to top (3D orbs) -->
+  <a href="https://wa.me/919427534693" target="_blank" class="whatsapp-float"><i class="bi bi-whatsapp"></i></a>
+  <button id="backToTop" class="btn rounded-circle p-3" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Demo Modal (same content, premium glass) -->
+  <div class="modal fade" id="demoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content"
+        style="background: rgba(10,20,35,0.95); backdrop-filter: blur(40px); border: 2px solid rgba(90,163,198,0.3); border-radius: 40px;">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold text-white fs-2" id="demoModalLabel">Schedule a Demo</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body pt-2">
+          <p class="text-secondary small mb-4 fs-5">Tell us a bit about your company so we can tailor the demo. Fields
+            marked <span class="text-danger">*</span> are required.</p>
+          <form id="demoForm" novalidate>
+            <div class="row g-4">
+              <div class="col-md-6"><label class="form-label text-white">Company Name <span
+                    class="text-danger">*</span></label><input type="text"
+                  class="form-control form-control-lg bg-dark text-white border-info" name="company_name" required>
+                <div class="invalid-feedback">Company name is required.</div>
+              </div>
+              <div class="col-md-6"><label class="form-label text-white">Contact Person <span
+                    class="text-danger">*</span></label><input type="text"
+                  class="form-control form-control-lg bg-dark text-white border-info" name="contact_person" required>
+                <div class="invalid-feedback">Contact person is required.</div>
+              </div>
+              <div class="col-md-6"><label class="form-label text-white">Mobile <span
+                    class="text-danger">*</span></label><input type="tel" pattern="[0-9]{10,}"
+                  class="form-control form-control-lg bg-dark text-white border-info" name="mobile" required>
+                <div class="invalid-feedback">Please enter a valid mobile number.</div>
+              </div>
+              <!-- <div class="col-md-6"><label class="form-label text-white">Email <span
+                    class="text-danger">*</span></label><input type="email"
+                  class="form-control form-control-lg bg-dark text-white border-info" name="email" required>
+                <div class="invalid-feedback">Please enter a valid email.</div>
+              </div> -->
+              <div class="col-md-6"><label class="form-label text-white">Situable time <span
+                    class="text-danger">*</span> </label><input type="text"
+                  class="form-control form-control-lg bg-dark text-white border-info" name="pincode"></div>
+            </div>
+            <div class="form-text mt-3 text-info">We’ll use this info to tailor your demo and get you set up quickly.
+            </div>
+            <div class="d-flex justify-content-end gap-3 mt-5">
+              <button type="button" class="btn btn-outline-light btn-lg px-5" data-bs-dismiss="modal">Cancel</button>
+              <button type="submit" class="btn btn-primary btn-lg px-5">Request Demo</button>
+            </div>
+            <div id="demoFormSuccess" class="alert alert-success d-none mt-4 mb-0" role="alert">Thanks! Your demo
+              request has been received. We’ll contact you shortly.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS: GSAP + THREE + AOS + BOOTSTRAP -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // ========== INIT AOS ==========
+    AOS.init({
+      once: false,
+      mirror: true,
+      duration: 1000,
+      easing: 'ease-out-cubic',
+    });
+
+    // ========== GSAP SCROLLTRIGGER PARALLAX ==========
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.utils.toArray('.section').forEach(section => {
+      gsap.fromTo(section,
+        { opacity: 0, y: 100 },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 1.8,
+          scrollTrigger: {
+            trigger: section,
+            start: 'top 85%',
+            end: 'top 30%',
+            scrub: 1.2,
+          }
+        }
+      );
+    });
+
+    // Parallax for hero
+    gsap.to('.hero .glass', {
+      y: 30,
+      scrollTrigger: {
+        trigger: '.hero',
+        start: 'top top',
+        end: 'bottom top',
+        scrub: 2,
+      }
+    });
+
+    // ========== THREE.JS CINEMATIC BACKGROUND ==========
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('three-canvas'), alpha: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+    // Starfield / particles
+    const particlesGeo = new THREE.BufferGeometry();
+    const particlesCount = 1800;
+    const posArray = new Float32Array(particlesCount * 3);
+    for (let i = 0; i < particlesCount * 3; i += 3) {
+      posArray[i] = (Math.random() - 0.5) * 200;
+      posArray[i + 1] = (Math.random() - 0.5) * 200;
+      posArray[i + 2] = (Math.random() - 0.5) * 200 - 50; // depth
+    }
+    particlesGeo.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+
+    const particlesMat = new THREE.PointsMaterial({
+      size: 0.45,
+      color: 0x5aa3c6,
+      transparent: true,
+      opacity: 0.4,
+      blending: THREE.AdditiveBlending,
+    });
+    const particles = new THREE.Points(particlesGeo, particlesMat);
+    scene.add(particles);
+
+    // second layer tiny dots
+    const particlesGeo2 = new THREE.BufferGeometry();
+    const posArray2 = new Float32Array(800 * 3);
+    for (let i = 0; i < 800 * 3; i += 3) {
+      posArray2[i] = (Math.random() - 0.5) * 300;
+      posArray2[i + 1] = (Math.random() - 0.5) * 300;
+      posArray2[i + 2] = (Math.random() - 0.5) * 200 - 100;
+    }
+    particlesGeo2.setAttribute('position', new THREE.BufferAttribute(posArray2, 3));
+    const particlesMat2 = new THREE.PointsMaterial({
+      size: 0.2,
+      color: 0xa0d0ff,
+      transparent: true,
+      opacity: 0.3,
+      blending: THREE.AdditiveBlending,
+    });
+    const particles2 = new THREE.Points(particlesGeo2, particlesMat2);
+    scene.add(particles2);
+
+    camera.position.z = 60;
+    camera.position.x = 0;
+    camera.position.y = 0;
+
+    function animateParticles() {
+      particles.rotation.y += 0.00015;
+      particles.rotation.x += 0.0001;
+      particles2.rotation.y -= 0.0002;
+      particles2.rotation.x -= 0.0001;
+      renderer.render(scene, camera);
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    // ========== NAVBAR SCROLL, BACK TO TOP, YEAR ==========
+    const nav = document.querySelector('.navbar');
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) nav.classList.add('scrolled');
+      else nav.classList.remove('scrolled');
+      if (window.scrollY > 400) backToTop.classList.add('show');
+      else backToTop.classList.remove('show');
+    });
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ========== DEMO FORM ==========
+    const form = document.getElementById('demoForm');
+    const success = document.getElementById('demoFormSuccess');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        e.stopPropagation();
+        form.classList.add('was-validated');
+        success.classList.add('d-none');
+        return;
+      }
+      success.classList.remove('d-none');
+      form.classList.remove('was-validated');
+    });
+  </script>
+</body>
+
+</html>
